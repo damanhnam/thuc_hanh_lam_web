@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../namhtml"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "workspace"
+	}
+}

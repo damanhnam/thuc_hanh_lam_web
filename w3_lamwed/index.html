@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo web</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+<link rel="stylesheet" href="assets/icon/themify-icons/themify-icons.css"
+</head>
+
+<body>
+    <div id="main">
+
+        <!-- HEADER -->
+        <div id="header">
+            <ul id="nav">
+                <li><a href="">Home</a></li>
+                <li><a href="">Band</a></li>
+                <li><a href="">Tour</a></li>
+                <li><a href="">Contact</a></li>
+
+                <li>
+                    <a href="">
+                        More
+                        <i class="nav-arrow-down ti-angle-down"></i>
+                    </a>
+                    <ul class="subnav">
+                        <li><a href="">Merchandise</a></li>
+                        <li><a href="">Extras</a></li>
+                        <li><a href="">Media</a></li>
+                    </ul>
+                </li>
+            </ul>
+
+            <div class="search-btn">
+                <i class="search-icon ti-search"></i>
+            </div>
+        </div>
+
+        <!-- SLIDER -->
+        <div id="slider">
+
+
+        </div>
+
+        <!-- CONTENT -->
+        <div id="content">
+
+            <!-- ABOUT / BAND -->
+            <div class="content-section">
+                <h2 class="section-heading">THE BAND</h2>
+                <p class="section-sub-heading">Wow, fantastic baby</p>
+
+                <p class="about-text">
+                    The K-pop group famous for its members G-Dragon, Taeyang, Daesung...
+                </p>
+
+                <div class="members-list">
+                    <div class="member-item">
+                        <p class="member-name">G-Dragon</p>
+                        <img src="/w3_lamwed/assets/img/band/member1.jpg" class="member-img">
+                    </div>
+
+                    <div class="member-item">
+                        <p class="member-name">TOP</p>
+                        <img src="/w3_lamwed/assets/img/band/member2.jfif" class="member-img">
+                    </div>
+
+                    <div class="member-item">
+                        <p class="member-name">Daesung</p>
+                        <img src="/w3_lamwed/assets/img/band/member3.webp" class="member-img">
+                    </div>
+                </div>
+            </div>
+
+            <!-- TOUR SECTION dưới BAND -->
+            <div class="tour-section">
+                 <div class="content-section">
+                <h2 class="section-heading text-white">TOUR DATES</h2>
+                <p class="section-sub-heading text-white">Remember to book your ticket</p>
+                    <ul class="ticket-list">
+                        <li>October <span class="sold-out">Sold out</span></li>
+                        <li>November <span class="sold-out">Sold out</span></li>
+                        <li>December <span class="quantity">9</span></li>
+                    </ul>
+                    <!-- Places -->
+                     <div class="place-list">
+                        <div class="place-item">
+                            <img src="./assets/img/places/dia danh 1.jpg" alt="viet nam" class="place-img">
+                            <div class="place-body">
+                                <h3 class="place-heading">Viet Nam</h3>
+                                <p class="place-time">Friday 20 December 2025</p>
+                                <p class="place-text">The beautiful country with famous landmark</p>
+                                <button  class="place-buy-btn js-buy-ticket">Buy Tickets</button>
+                            </div>
+                            
+
+                            </div>
+                        </div>
+                        <div class="place-item">
+                            <img src="./assets/img/places/dia danh 2.png" alt="paris" class="place-img">
+                            <div class="place-body">
+                                <h3 class="place-heading">Paris</h3>
+                                <p class="place-time">Monday 25 December 2025</p>
+                                <p class="place-text">That place is famous for eiffel tower</p>
+                                <button  class="place-buy-btn js-buy-ticket">Buy Tickets</button>
+                            </div>
+                        </div>
+                        <div class="place-item">
+                            <img src="/w3_lamwed/assets/img/places/dia danh 3.jpg" alt="Korea" class="place-img">
+                            <div class="place-body">
+                                <h3 class="place-heading">Korea</h3>
+                                <p class="place-time">Sunday 31 December 2025</p>
+                                <p class="place-text">A place known as the land of kimchi and cherry blossoms</p>
+                                <button class="place-buy-btn js-buy-ticket">Buy Tickets</button>
+                            </div>
+                        </div>
+                     <div class="clear">
+
+                     </div>
+                 </div>
+
+            </div>
+
+            
+            
+            
+
+            <!-- CONTACT SECTION dưới TOUR -->
+            <div class="content-section">
+                <h2 class="section-heading">CONTACT</h2>
+                <p class="section-sub-heading">Fan? Drop a note</p>
+            </div>
+        
+        
+            <div id="footer">
+
+        </div>
+
+
+
+    </div>
+    <div class="modal">
+        <div class="modal-container">
+            <div class="modal-close">
+                <i class="ti-close"></i>
+            </div>
+            <header class="modal-header">
+                <i class="modal-icon ti-bag"></i>
+                Tickets
+            </header>
+            <div class="modal-body">
+                <label for="tiket-quantity" class="modal-label">
+                    <i class="ti-shopping-cart"></i>
+                    Tickets, $45 per person
+                </label>
+                <input id="tiket-quantity"class="modal-input" placeholder="How many?">
+
+                <label for="ticket-email" class="modal-label">
+                    <i class="ti-user"></i>
+                    Send to
+                </label>
+                <input id="ticket-email"class="modal-input" placeholder="Enter email...?">
+
+                <button id="buy-ticket">
+                    Pay<i class="ti-check"></i>
+                </button>
+            </div>
+            <footer class="modal-footer">
+               <p class="modal-help">Need <a >help?</a></p>
+            </footer>
+        </div>
+    </div>
+    </div>
+    <script>
+        const bytBtns = document.querySelectorAll('.js-buy-ticket');
+        function showBuyTicket(){
+                alert("Show")
+        }
+        for(const bytBtn of bytBtns){
+            bytBtn.addEventListener('click', showBuyTicket(){
+              
+        }
+    </script>
+</body>
+
+</html>
